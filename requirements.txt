@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sentence-transformers
+faiss-cpu
+numpy
+python-dotenv
+google-genai
+streamlit
+plotly
+pandas
+requests
+pytest
